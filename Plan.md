@@ -1,7 +1,7 @@
 ```
 # Hospital Management App(main branch)
 
-To manage appointment, patient history, payments(separate branch), pharmacy management(finding alternative medicines)(separate branch), medical staff(separate branch), integrate a small llm(locally trained) for summarizing the patient health status for pateint for doctors. Integarate a workout(specilized) for specific patients(separate branch), emergency cases(separate branch)
+To manage appointment, patient history, payments(separate branch), pharmacy management(finding alternative medicines)(separate branch), medical staff(separate branch), integrate a small llm(locally trained) for summarizing the patient health status for pateint for doctors(separate branch). Integarate a workout(specilized) for specific patients(separate branch), emergency cases(separate branch)
 
 ## Roles
 
